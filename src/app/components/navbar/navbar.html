@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar</title>
+</head>
+<body>
+ <nav class="navbar navbar-expand-lg navbar-dark navbar-gamer fixed-top">
+  <div class="container">
+    <!-- LOGO + NOMBRE -->
+    <a class="navbar-brand d-flex align-items-center" href="#inicio">
+      <img
+        src="assets/logo/logo.png"
+        alt="TechZone Logo"
+        class="navbar-logo me-2"
+      />
+      <span class="brand-text">TechZone Store</span>
+    </a>
+
+    <!-- BOTÓN HAMBURGUESA -->
+    <button
+      class="navbar-toggler border-0"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#mainNavbar"
+      aria-controls="mainNavbar"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- MENÚ -->
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item">
+          <a class="nav-link" href="#inicio">Inicio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#productos">Productos</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#contacto">Contacto</a>
+        </li>
+      </ul>
+
+      <!-- CARRITO -->
+      <button
+        class="btn btn-cart-gamer ms-lg-3 mt-3 mt-lg-0 d-flex align-items-center"
+        type="button"
+        (click)="onOpenCart()"
+      >
+        <span class="cart-icon pulse-glow me-2">
+          <i class="bi bi-cart-fill"></i>
+        </span>
+        <span class="cart-label me-2"></span>
+        <span class="cart-amount me-2">
+          ${{ totalAmount | number: '1.2-2' }}
+        </span>
+
+        <!-- BURBUJA DE CANTIDAD -->
+        <span
+          class="cart-badge"
+          *ngIf="totalItems > 0"
+        >
+          {{ totalItems }}
+        </span>
+      </button>
+    </div>
+  </div>
+</nav>
+</body>
+</html>

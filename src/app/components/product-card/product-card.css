@@ -1,0 +1,99 @@
+/* ================================
+   CARD GAMER – Fondo oscuro + borde neon
+   ================================ */
+.product-card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  border-radius: 14px;
+  background: #0f172a; /* fondo gamer oscuro */
+  border: 1px solid rgba(96, 165, 250, 0.35); /* azul neon */
+  box-shadow: 0 0 18px rgba(59, 130, 246, 0.25);
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
+  color: #e5e7eb; /* FORZAR TEXTO CLARO */
+}
+
+/* Hover con glow gamer */
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 25px rgba(56, 189, 248, 0.55);
+  border-color: #3b82f6;
+}
+
+/* ================================
+   IMAGEN DEL PRODUCTO
+   ================================ */
+.product-img-wrapper {
+  height: 160px;
+  padding: 10px;
+  background: linear-gradient(180deg, #1e293b, #0f172a);
+  border-bottom: 1px solid rgba(59, 130, 246, 0.3);
+}
+
+.product-img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 0 10px rgba(56, 189, 248, 0.4));
+}
+
+/* ================================
+   TÍTULO
+   ================================ */
+.product-title,
+.card-title {
+  color: #e2e8f0 !important;
+  font-size: 1rem;
+  font-weight: 600;
+  text-shadow: 0 0 6px rgba(147, 197, 253, 0.45);
+  min-height: 2.5rem;
+  line-height: 1.25rem;
+}
+
+/* ================================
+   PRECIO gamer neon
+   ================================ */
+.product-price {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #22c55e !important;
+  text-shadow: 0 0 8px rgba(34, 197, 94, 0.5);
+}
+
+/* ================================
+   CATEGORÍA / Texto pequeño
+   ================================ */
+.product-card .card-body small {
+  color: #9ca3af !important;
+}
+
+
+.product-card .card-body p {
+  color: #cbd5f5 !important;
+}
+
+/* ================================
+   BOTÓN “AGREGAR AL CARRITO”
+   ================================ */
+.product-card .btn {
+  margin-top: auto;
+  background: linear-gradient(90deg, #3b82f6, #06b6d4);
+  border: none;
+  color: white !important;
+  font-weight: 700;
+  text-transform: uppercase;
+  border-radius: 8px;
+  letter-spacing: 0.5px;
+  box-shadow: 0 0 15px rgba(56, 189, 248, 0.5);
+  transition: background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card .btn:hover {
+  background: linear-gradient(90deg, #06b6d4, #8b5cf6);
+  box-shadow: 0 0 25px rgba(139, 92, 246, 0.8);
+}
+
+/* ================================
+   FIN – TechZone Gamer Style
+   ================================ */
+

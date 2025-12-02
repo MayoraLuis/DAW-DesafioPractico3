@@ -1,0 +1,186 @@
+/* ===========================
+   NAVBAR GAMER NEON
+   =========================== */
+
+.navbar-gamer {
+  background: radial-gradient(circle at top, #020617 0, #020617 45%, #0b1120 100%);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.35);
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.9);
+  padding-top: 0.4rem;
+  padding-bottom: 0.4rem;
+}
+
+/* LOGO */
+.navbar-logo {
+  height: 60px;
+  width: auto;
+  border-radius: 6px;
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.7);
+}
+
+/* TEXTO MARCA */
+.brand-text {
+  font-weight: 700;
+  font-size: 1.1rem;
+  letter-spacing: 0.04em;
+  color: #e5e7eb;
+}
+
+/* LINKS DEL MENÚ */
+.navbar-gamer .nav-link {
+  color: #cbd5f5;
+  font-weight: 500;
+  margin-left: 0.75rem;
+  margin-right: 0.75rem;
+  position: relative;
+  padding-bottom: 0.25rem;
+}
+
+.navbar-gamer .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  width: 0;
+  background: linear-gradient(90deg, #22d3ee, #3b82f6);
+  border-radius: 999px;
+  transition: width 0.2s ease;
+}
+
+.navbar-gamer .nav-link:hover {
+  color: #f9fafb;
+}
+
+.navbar-gamer .nav-link:hover::after {
+  width: 100%;
+}
+
+/* BOTÓN HAMBURGUESA */
+.navbar-gamer .navbar-toggler {
+  box-shadow: none;
+}
+
+.navbar-gamer .navbar-toggler-icon {
+  filter: drop-shadow(0 0 4px rgba(56, 189, 248, 0.8));
+}
+
+/* ===========================
+   BOTÓN CARRITO RGB
+   =========================== */
+
+.btn-cart-gamer {
+  position: relative;
+  border-radius: 999px;
+  border: none;
+  padding: 6px 14px;
+  background: linear-gradient(90deg, #22c55e, #14b8a6);
+  color: #020617;
+  font-weight: 700;
+  box-shadow:
+    0 0 0 1px rgba(15, 23, 42, 0.9),
+    0 0 18px rgba(56, 189, 248, 0.7);
+  overflow: hidden;
+}
+
+/* Glow detrás del botón */
+.btn-cart-gamer::before {
+  content: "";
+  position: absolute;
+  inset: -30%;
+  background: radial-gradient(circle at 0 0, #22d3ee, transparent 55%),
+    radial-gradient(circle at 100% 100%, #ec4899, transparent 50%);
+  opacity: 0.6;
+  z-index: -1;
+}
+
+/* Contenido interno */
+.btn-cart-gamer .cart-icon i {
+  font-size: 1rem;
+}
+
+.btn-cart-gamer .cart-label {
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 0.8rem;
+}
+
+.btn-cart-gamer .cart-amount {
+  font-size: 0.8rem;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.2);
+}
+
+/* Burbuja de cantidad */
+.cart-badge {
+  min-width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: #ef4444;
+  color: #f9fafb;
+  font-size: 0.7rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 4px;
+  box-shadow: 0 0 10px rgba(239, 68, 68, 0.9);
+}
+
+/* Hover del carrito */
+.btn-cart-gamer:hover {
+  filter: brightness(1.05);
+  box-shadow:
+    0 0 0 1px rgba(15, 23, 42, 0.9),
+    0 0 26px rgba(56, 189, 248, 0.9);
+}
+
+/* ====== EFECTO PULSE GAMER PARA ÍCONO DEL CARRITO ====== */
+
+.pulse-glow i {
+  font-size: 1.3rem;
+  color: #22d3ee; /* azul neon */
+  animation: pulseGlow 1.4s infinite ease-in-out;
+}
+
+/* Animación pulse tipo respiración */
+@keyframes pulseGlow {
+  0% {
+    text-shadow: 0 0 6px rgba(56, 189, 248, 0.8),
+                 0 0 12px rgba(56, 189, 248, 0.5),
+                 0 0 18px rgba(56, 189, 248, 0.25);
+    transform: scale(1.25);
+  }
+  50% {
+    text-shadow: 0 0 12px rgba(139, 92, 246, 1),
+                 0 0 22px rgba(139, 92, 246, 0.7),
+                 0 0 30px rgba(139, 92, 246, 0.4);
+    transform: scale(1.15);
+    color: #8b5cf6; /* morado neon gamer */
+  }
+  100% {
+    text-shadow: 0 0 6px rgba(56, 189, 248, 0.8),
+                 0 0 12px rgba(56, 189, 248, 0.5),
+                 0 0 18px rgba(56, 189, 248, 0.25);
+    transform: scale(1);
+    color: #22d3ee;
+  }
+}
+
+/* ===========================
+   RESPONSIVE
+   =========================== */
+
+@media (max-width: 991.98px) {
+  .navbar-gamer .nav-link {
+    margin-left: 0;
+    margin-right: 0;
+    padding-top: 0.45rem;
+    padding-bottom: 0.45rem;
+  }
+
+  .btn-cart-gamer {
+    width: 100%;
+    justify-content: center;
+  }
+}

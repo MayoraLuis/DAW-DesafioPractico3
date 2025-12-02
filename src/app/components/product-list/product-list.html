@@ -1,0 +1,120 @@
+<section id="productos" class="container mt-5">
+  <div class="row mb-3">
+    <!-- Filtro por categoría -->
+    <div class="col-md-4 mb-2">
+      <label class="form-label"><strong>Categoría:</strong></label>
+      <select
+        class="form-select"
+        [(ngModel)]="selectedCategory"
+        (change)="applyFilters()"
+      >
+        <option value="">Todas las categorías</option>
+        <option *ngFor="let cat of categories" [value]="cat">
+          {{ cat }}
+        </option>
+      </select>
+    </div>
+
+    <!-- Búsqueda por nombre -->
+    <div class="col-md-4 mb-2">
+      <label class="form-label"><strong>Búsqueda por nombre:</strong></label>
+      <input
+        class="form-control"
+        type="text"
+        placeholder="Buscar producto..."
+        [(ngModel)]="searchText"
+        (input)="applyFilters()"
+      />
+    </div>
+  </div>
+
+  <h3 class="text-primary mb-4">
+    Productos de la categoría:
+    <span class="text-light">
+      {{ selectedCategory || 'Todas' }}
+    </span>
+  </h3>
+
+  <!-- Mensaje si no hay productos -->
+  <div *ngIf="filteredProducts.length === 0" class="text-muted mb-3">
+    No hay productos para mostrar.
+  </div>
+
+  <div class="row">
+    <!-- Cards de productos (máx. 9) -->
+    <div
+      class="col-md-4 mb-4"
+      *ngFor="let p of filteredProducts | slice:0:9"
+    >
+      <app-product-card
+        [product]="p"
+        (details)="onShowDetails($event)"
+      ></app-product-card>
+    </div>
+  </div>
+
+  <!-- ========= MODAL DETALLES PRODUCTO ========= -->
+  <div *ngIf="selectedProduct">
+    <!-- Fondo oscuro -->
+    <div class="modal-backdrop fade show"></div>
+
+    <div class="modal fade show d-block product-detail-modal" tabindex="-1">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">{{ selectedProduct.title }}</h5>
+            <button
+              type="button"
+              class="btn-close"
+              (click)="closeDetails()"
+            ></button>
+          </div>
+
+          <div class="modal-body row">
+            <div class="col-md-5 text-center mb-3 mb-md-0">
+              <img
+                [src]="selectedProduct.image"
+                [alt]="selectedProduct.title"
+                class="img-fluid"
+              />
+            </div>
+
+            <div class="col-md-7">
+              <p class="mb-2">
+                <strong>Precio:</strong>
+                $ {{ selectedProduct.price | number:'1.2-2' }}
+              </p>
+
+              <p class="mb-2">
+                <strong>Categoría:</strong>
+                {{ selectedProduct.typeCategory }}
+        
+              </p>
+
+              <p class="product-description">
+                {{ selectedProduct.description }}
+              </p>
+            </div>
+          </div>
+
+          <div class="modal-footer d-flex justify-content-between">
+            <button
+              type="button"
+              class="btn btn-outline-secondary"
+              (click)="closeDetails()"
+            >
+              Cancelar
+            </button>
+            <button
+              type="button"
+              class="btn btn-primary"
+              (click)="addSelectedToCart()"
+            >
+              Agregar al carrito
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

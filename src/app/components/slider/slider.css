@@ -1,0 +1,40 @@
+.slider-section {
+  margin-top: 1.5rem;
+  margin-bottom: 2rem;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.85);
+}
+
+/* Altura fija para el slider, ajustable */
+.slider-section .carousel-item {
+  height: 320px;
+  background-color: #020617;
+}
+
+/* Imagen que se adapta sin deformarse */
+.slider-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Texto de caption con estilo gamer */
+.carousel-caption h5 {
+  font-weight: 800;
+  text-shadow: 0 0 14px rgba(15, 23, 42, 0.9);
+}
+
+.carousel-caption p {
+  font-size: 0.9rem;
+}
+
+@media (max-width: 767.98px) {
+  .slider-section .carousel-item {
+    height: 220px;
+  }
+
+  .carousel-caption {
+    font-size: 0.8rem;
+  }
+}

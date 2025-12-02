@@ -1,0 +1,185 @@
+/* ================================
+   OVERLAY - Fondo Oscuro Gamer
+================================ */
+.cart-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(4px);
+  z-index: 1050;
+}
+
+/* ================================
+   MODAL PRINCIPAL
+================================ */
+.cart-modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 92%;
+  max-width: 900px;
+
+  background: #0f172a;
+  color: #ffffff !important;
+
+  border-radius: 14px;
+  border: 2px solid rgba(56, 189, 248, 0.4);
+
+  box-shadow: 0 0 45px rgba(56, 189, 248, 0.55),
+              0 0 10px rgba(0, 0, 0, 0.6);
+
+  z-index: 1060;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* ================================
+   HEADER & FOOTER
+================================ */
+.cart-header,
+.cart-footer {
+  padding: 14px 20px;
+  background: rgba(30, 41, 59, 0.92);
+  border-bottom: 1px solid rgba(56, 189, 248, 0.35);
+}
+
+.cart-header h4 {
+  font-weight: 900;
+  color: #38bdf8;
+  text-shadow: 0 0 14px rgba(56, 189, 248, 0.9);
+}
+
+/* ================================
+   BOTÓN DE CIERRE
+================================ */
+.btn-close-custom {
+  background: none;
+  border: none;
+  color: #94a3b8;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn-close-custom:hover {
+  color: #ec4899;
+  text-shadow: 0 0 14px rgba(236, 72, 153, 0.8);
+}
+
+/* ================================
+   CUERPO DEL MODAL
+================================ */
+.cart-body {
+  padding: 16px 20px;
+  max-height: 380px;
+  overflow-y: auto;
+}
+
+/* Scroll más gamer */
+.cart-body::-webkit-scrollbar {
+  width: 8px;
+}
+
+.cart-body::-webkit-scrollbar-thumb {
+  background: #38bdf8;
+  border-radius: 12px;
+}
+
+.cart-body::-webkit-scrollbar-thumb:hover {
+  background: #0ea5e9;
+}
+
+/* ================================
+   TABLA DE PRODUCTOS
+================================ */
+.cart-table thead tr {
+  background: rgba(30, 41, 59, 0.9);
+  color: #3b82f6;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.cart-table thead th {
+  font-size: 0.75rem;
+  letter-spacing: 0.5px;
+}
+
+.cart-table tbody td {
+  vertical-align: middle;
+  border-color: rgba(56, 189, 248, 0.25);
+  color: #0c0c0c;
+}
+
+/* ================================
+   BOTONES: CANTIDAD / ELIMINAR
+================================ */
+.btn-outline-light {
+  border: 1px solid #38bdf8;
+  color: #38bdf8 !important;
+  border-radius: 6px;
+  transition: 0.2s ease;
+}
+
+.btn-outline-light:hover {
+  background: #38bdf8;
+  color: #0f172a !important;
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.8);
+}
+
+.btn-outline-danger {
+  border: 1px solid #ec4899;
+  color: #ec4899 !important;
+  border-radius: 6px;
+  transition: 0.2s ease;
+}
+
+.btn-outline-danger:hover {
+  background: #ec4899;
+  color: #0f172a !important;
+  box-shadow: 0 0 14px rgba(236, 72, 153, 0.9);
+}
+
+/* ================================
+   BOTÓN PAGAR
+================================ */
+.btn-success {
+  background: linear-gradient(90deg, #22c55e, #4ade80);
+  border: none;
+  font-weight: 800;
+  color: #0f172a;
+  border-radius: 8px;
+  padding: 8px 20px;
+  box-shadow: 0 0 20px rgba(34, 197, 94, 0.6);
+}
+
+.btn-success:hover {
+  background: linear-gradient(90deg, #4ade80, #22c55e);
+  box-shadow: 0 0 26px rgba(74, 222, 128, 0.85);
+}
+
+/* ================================
+   BOTÓN CERRAR
+================================ */
+.btn-secondary {
+  background: #334155;
+  color: #f1f5f9;
+  border-radius: 8px;
+  padding: 8px 18px;
+}
+
+.btn-secondary:hover {
+  background: #475569;
+}
+
+/* ================================
+   DESCRIPCIÓN DEL PRODUCTO
+================================ */
+.product-description {
+  color: #ffffff !important;
+  opacity: 0.9;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  
+}

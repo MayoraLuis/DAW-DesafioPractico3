@@ -1,0 +1,41 @@
+#productos {
+  padding-top: 1rem;
+  padding-bottom: 2rem;
+}
+
+.product-detail-modal .modal-content {
+  border-radius: 18px;
+  background: radial-gradient(circle at top left, #1e293b, #020617);
+  color: #e5e7eb;
+  box-shadow: 0 25px 60px rgba(15, 23, 42, 0.9);
+}
+
+.product-detail-modal .btn-primary {
+  background: linear-gradient(90deg, #3b82f6, #06b6d4);
+  border: none;
+}
+
+.product-detail-modal .btn-primary:hover {
+  background: linear-gradient(90deg, #06b6d4, #8b5cf6);
+}
+
+.product-detail-modal .modal-header {
+  border-bottom-color: rgba(148, 163, 184, 0.25);
+}
+
+.product-detail-modal .modal-footer {
+  border-top-color: rgba(148, 163, 184, 0.25);
+}
+
+/* Modal de detalles: texto general en claro */
+.product-detail-modal .modal-content {
+  color: #e5e7eb;
+}
+
+/* Descripción del producto en blanco sólido */
+.product-detail-modal .product-description {
+  color: #ffffff !important;
+  opacity: 1 !important;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
